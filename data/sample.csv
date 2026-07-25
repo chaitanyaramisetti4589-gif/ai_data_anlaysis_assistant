@@ -1,0 +1,11 @@
+EmployeeID,Name,Department,Salary,Experience,City
+101,Alice,HR,55000,3,New York
+102,Bob,IT,72000,5,Chicago
+103,Charlie,Finance,68000,4,Boston
+104,David,IT,85000,7,Seattle
+105,Eva,Marketing,60000,2,Miami
+106,Frank,Finance,78000,6,Dallas
+107,Grace,HR,52000,1,Boston
+108,Henry,Marketing,65000,4,Chicago
+109,Ivy,IT,91000,8,Seattle
+110,Jack,Finance,70000,5,Dallas

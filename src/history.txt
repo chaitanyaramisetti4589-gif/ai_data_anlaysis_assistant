@@ -1,0 +1,4 @@
+Question:Which department has the highest average salary?
+Answer:The IT department has the highest average salary, which is $82,666.67.
+Question:How many employees work in IT?
+Answer:There are 3 employees who work in the IT department.
